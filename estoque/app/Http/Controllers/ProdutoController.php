@@ -58,7 +58,7 @@ class ProdutoController extends Controller
         }
 
         //Crinado novo produto 
-        $produto = new Produto($params);
+        $produto = new Produto($request->only(['title', 'price', 'quantidade', 'marca_id']));
 
         // salvar no banco de dados
         $produto->save();
