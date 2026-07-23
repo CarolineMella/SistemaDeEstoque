@@ -32,7 +32,7 @@ Route::get('/produtos/edit/{id}', [ProdutoController::class, 'edit'])->name('edi
 Route::post('/produtos/save', [ProdutoController::class, 'save'])->name('save');
 
 //Remover produtos
-Route::get('/produtos/remove/{id}', [ProdutoController::class, 'remove']);
+Route::delete('/produtos/remove/{id}', [ProdutoController::class, 'remove']);
 
 //Lista Json dos produtos do Database
 Route::get('/produtos/json', [ProdutoController::class, 'listaJson']);
